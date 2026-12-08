@@ -1,0 +1,6 @@
+{
+  "name": "astra-advisor",
+  "version": "1.0.0",
+  "description": "Get a focused second opinion from Sol Low, Astra Low, or Astra Medium and track outcomes locally.",
+  "skills": "./skills/"
+}
